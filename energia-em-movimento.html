@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Energia em Movimento</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: 'Trebuchet MS', Verdana, sans-serif;
+    background: #101820; color: #eef4f8; padding: 40px 16px;
+  }
+  header { text-align: center; margin-bottom: 40px; }
+  header h1 { font-size: 2.3rem; margin: 0; color: #4be0a1; }
+  header p { color: #9fb3bf; margin-top: 8px; }
+  main { max-width: 640px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+  .post {
+    background: #182530; border: 1px solid #24313d; border-radius: 16px;
+    padding: 24px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  }
+  .post h2 { margin-top: 0; color: #4be0a1; }
+  .post p { line-height: 1.6; color: #c6d4dc; }
+  .tag {
+    display: inline-block; background: #ff6b4a; color: #101820;
+    font-size: 0.75rem; font-weight: bold; padding: 4px 10px;
+    border-radius: 999px; margin-bottom: 12px;
+  }
+  .reacoes { display: flex; gap: 12px; margin-top: 16px; }
+  button {
+    display: flex; align-items: center; gap: 8px;
+    background: #24313d; color: #eef4f8; border: 1px solid #33424f;
+    border-radius: 10px; padding: 8px 14px; font-size: 1rem; cursor: pointer;
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+  button:hover { background: #33424f; transform: translateY(-2px); }
+  button:active { transform: scale(0.95); }
+  button span { font-weight: bold; color: #4be0a1; }
+  footer { text-align: center; margin-top: 48px; color: #6c8390; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>💪 Energia em Movimento</h1>
+    <p>Treinos, hábitos e motivação pra sair do sofá</p>
+  </header>
+  <main>
+    <article class="post">
+      <span class="tag">TREINO</span>
+      <h2>Treino de 20 minutos para dias corridos</h2>
+      <p>Sem academia, sem equipamento: uma sequência de exercícios funcionais que trabalha o corpo todo em menos tempo que um episódio de série.</p>
+      <div class="reacoes">
+        <button>💪<span>0</span></button>
+        <button>🔥<span>0</span></button>
+        <button>🏃<span>0</span></button>
+      </div>
+    </article>
+    <article class="post">
+      <span class="tag">HÁBITO</span>
+      <h2>Como criar o hábito de se exercitar sem depender de motivação</h2>
+      <p>A motivação vai e volta, mas o hábito fica. Veja estratégias simples para transformar o treino em algo automático no seu dia.</p>
+      <div class="reacoes">
+        <button>💪<span>0</span></button>
+        <button>🔥<span>0</span></button>
+        <button>🏃<span>0</span></button>
+      </div>
+    </article>
+    <article class="post">
+      <span class="tag">RECUPERAÇÃO</span>
+      <h2>Descanso também é treino: entenda por que dormir bem importa</h2>
+      <p>Ganho muscular e desempenho físico dependem tanto do sono quanto do treino em si. Veja como priorizar essa parte esquecida da rotina.</p>
+      <div class="reacoes">
+        <button>💪<span>0</span></button>
+        <button>🔥<span>0</span></button>
+        <button>🏃<span>0</span></button>
+      </div>
+    </article>
+  </main>
+  <footer>Feito para quem está construindo consistência, um dia de cada vez.</footer>
+<script>
+  const botoes = document.querySelectorAll("button");
+  botoes.forEach(function (botao) {
+    botao.addEventListener("click", botaoClicado);
+    function botaoClicado() {
+      let contador = botao.querySelector("span");
+      contador.textContent++;
+    }
+  });
+</script>
+</body>
+</html>
